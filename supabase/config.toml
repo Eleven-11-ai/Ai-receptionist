@@ -1,0 +1,10 @@
+# Minimal Supabase CLI config for local/linked projects.
+# Apply migrations with: supabase db push (or run SQL in the dashboard)
+
+project_id = "deskline"
+
+[auth]
+enabled = true
+
+[db]
+major_version = 15
